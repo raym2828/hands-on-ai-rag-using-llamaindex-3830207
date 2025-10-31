@@ -78,6 +78,8 @@ pip install llama-index-llms-openai==0.1.19
 pip install llama-index-embeddings-cohere==0.1.8
 pip install llama-index-embeddings-openai==0.1.9
 pip install llama-index-postprocessor-cohere-rerank==0.1.6 
+pip install llama-index-llms-azure-openai==0.1.8
+
 ```
 
 # Link IPython kernel to Conda Enviornment
